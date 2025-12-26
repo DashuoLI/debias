@@ -1,4 +1,4 @@
-
+[![DOI](https://zenodo.org/badge/1079452753.svg)](https://doi.org/10.5281/zenodo.18064909)
 
 # DeBias Pipeline
 
@@ -116,6 +116,7 @@ The pipeline generates:
 If you use this pipeline in your research, please cite:
 
 Shuo Li, Weihua Zeng, Wenyuan Li, Chun-Chi Liu, Yonggang Zhou, Xiaohui Ni, Mary L. Stackpole, Angela H. Yeh, Andrew Melehy, David S Lu, Steven S Raman, William Hsu, Lopa Mishra, Kirti Shetty, Benjamin Tran, Megumi Yokomizo, Preeti Ahuja, Yazhen Zhu, Hsian-Rong Tseng, Denise R. Aberle, Vatche G. Agopian, Steven-Huy B. Han, Samuel W. French, Steven M. Dubinett, Xianghong Jasmine Zhou, Wing Hung Wong. "Reducing demographic biases in biomedical machine learning: application to cancer detection using cfDNA methylation" Under Revision. 2025.
+
 
 
 
